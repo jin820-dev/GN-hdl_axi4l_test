@@ -1,0 +1,3 @@
+gn_axi4l_test_reg_busif.v
+gn_axi4l_test_reg_core.v
+gn_axi4l_test_reg_wrap.v

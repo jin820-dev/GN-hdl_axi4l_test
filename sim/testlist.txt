@@ -1,0 +1,2 @@
+sample_test
+axi4l_reg_access_test

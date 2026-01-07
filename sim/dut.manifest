@@ -1,0 +1,15 @@
+
+# ==== DUT Manifest ====
+set MANIFEST(DUT_NAME)          "gn_axi4l_test_reg_wrap"
+set MANIFEST(DUT_SRC_DIR)       "src"
+set MANIFEST(BOARD_DIR)         "sim/board"
+set MANIFEST(BOARD_NAME)        "board_top"
+set MANIFEST(SCENARIO_DIR)      "sim/scenario"
+set MANIFEST(SCOREBOARD_DIR)    "sim/scoreboard"
+set MANIFEST(SVA_DIR)           "sim/sva"
+set MANIFEST(ENABLE_SCB)        0
+set MANIFEST(ENABLE_SVA)        1
+set MANIFEST(SRCLIST)           "sim/srclist.txt"
+set MANIFEST(MDLLIST)           "sim/mdllist.txt"
+set MANIFEST(TESTLIST)          "sim/testlist.txt"
+set MANIFEST(TESTLIST_ALL)      "sim/testlist_all.txt"
